@@ -1,3 +1,8 @@
+#Table of Contents
+1. [title 1](#Title-of-document)
+
+
+
 # Title of document
 ## Subtitle
 Here is my documentation paragraph
